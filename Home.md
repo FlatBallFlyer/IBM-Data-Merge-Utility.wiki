@@ -3,8 +3,8 @@ Version 3.0 is now in beta, and fully deployable. The new template editor should
 
 If you are interested in using IDMU, here are a few links to get you started.
 * A quick introduction video: [https://www.youtube.com/watch?v=RY6KAqQorpk](https://www.youtube.com/watch?v=RY6KAqQorpk)
-* Deploying to Linux: As of v3.0 there is an official install script for RHEL-7, MySql(MariaDb) and Tomcat7.  
- Run idmu-war/install.pl with no parameters for instructions
+* Deploying to Linux: As of v3.0 b1g there is an official install script for RHEL-7, MySql(MariaDb) and Tomcat7.  
+ Run idmu-war/install.pl with no parameters for instructions. See the release notes for details.
 * Deploying with Docker: coming soon
 * Deploying with BlueMix: coming soon
 * After installing you can find documentation in http://yourhost:8080/idmu/Documentation.html
