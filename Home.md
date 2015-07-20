@@ -3,9 +3,7 @@ Version 3.0 is now in beta, and fully deployable. The new template editor should
 
 If you are interested in using IDMU, here are a few links to get you started.
 * A quick introduction video: [https://www.youtube.com/watch?v=RY6KAqQorpk](https://www.youtube.com/watch?v=RY6KAqQorpk)
-* Deploying to Linux: As of v3.0 Beta b1g there is an official install script: See the [the latest release notes](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/releases) for details.
-* Deploying with Docker: coming soon
-* Deploying with BlueMix: coming soon
-* After installing you can find documentation in http://yourhost:8080/idmu/Documentation.html
-* Getting started with the Template Editor: coming soon
+* See Deployment articles in the Wiki for Install/Config Instructions. 
+* Find the latest release at (https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/releases)
+* Current Documentation at 
 * A brief history: [http://www.ssgpp.com/dragonfly/2015/3/26/the-making-of-dragonfly](http://www.ssgpp.com/dragonfly/2015/3/26/the-making-of-dragonfly)
