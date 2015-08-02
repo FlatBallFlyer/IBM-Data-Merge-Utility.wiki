@@ -1,5 +1,4 @@
-If you are looking to stand up a quick demo server, there is an install script for RHEL 7. 
-  - https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/blob/v3.0/idmu-war/install.pl
+If you are looking to stand up a quick demo server, there is an install script for RHEL 7, available from the release page. 
 
 Run install.pl -i for an interactive install, or install.pl -q to accept all defaults
 
