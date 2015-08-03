@@ -1,4 +1,4 @@
-If you are looking to stand up a quick demo server, there is an install script for RHEL 7, available from the release page. 
+If you are looking to stand up a quick demo server, there is an install script for RHEL 7, available from the release page. This script is designed to install all prerequisites and the IDMU application on a RHEL 7 server.
 
 Run install.pl -i for an interactive install, or install.pl -q to accept all defaults
 
