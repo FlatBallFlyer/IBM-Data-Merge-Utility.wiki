@@ -1,4 +1,4 @@
-IDMU is a standard J2EE application with no container specific dependencies. The pre-requisits for IDMU v3.0 are:
+IDMU is a standard J2EE application with no container specific dependencies. The prerequisites for IDMU v3.0 are:
  - Java 1.8
  - J2EE 1.3 (Tested with Tomcat v1.7 and v1.8)
 
