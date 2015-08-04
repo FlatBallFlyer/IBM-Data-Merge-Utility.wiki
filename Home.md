@@ -6,4 +6,3 @@ If you are interested in using IDMU, here are a few links to get you started.
 * See Deploy articles in this Wiki for Install/Config Instructions. 
 * Find the latest release at (https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/releases)
 * Current Documentation at 
-* A brief history: [http://www.ssgpp.com/dragonfly/2015/3/26/the-making-of-dragonfly](http://www.ssgpp.com/dragonfly/2015/3/26/the-making-of-dragonfly)
