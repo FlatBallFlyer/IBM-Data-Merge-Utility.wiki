@@ -14,7 +14,7 @@ Once initial deployment of the WAR file and databases have been completed you ca
   - Configure JDBC Data Sources in the databasePools.properties file
     - see ${TOMCAT_DIR}/webapps/ROOT/WEB-INF/properties/databasePools-example.properties for details
 
-##Configure Servlet Init Parameter to enable database persistence of templates
+##Enable database persistence of templates
   - Configure the servlet init parameter db-persist to yes
 
 If you are installing on RHEL7 the setupIDMU.pl script on the release page can be used to perform these steps.
