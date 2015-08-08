@@ -1,5 +1,5 @@
 # Configuration Options
-Once initial deployment of the WAR file and databases have been completed you can perform the following optional configuration steps:
+Once initial deployment of the WAR file and database server have been completed you can perform the following optional configuration steps:
 ##Loading template collections
   - System Tempalte packages are located in ${TOMCAT_DIR}/webapps/ROOT/WEB-INF/templates/packages
     - Load the full set of System templates
