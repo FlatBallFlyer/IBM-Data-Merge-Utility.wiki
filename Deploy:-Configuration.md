@@ -7,7 +7,7 @@ Once initial deployment of the WAR file and databases have been completed you ca
     - Load the JDBC Testing Templates
       - curl --upload test.json http://localhost:8080/idmu/templatePackage
 
-##Create the JDBC Test Databases
+##Create the Template and Test JDBC Databases
   - Database Scripts are located in ${TOMCAT_DIR}/webapps/ROOT/WEB-INF/database folder
     - IDMU.v3.[type]_TEMPLATE.sql is the Template Database
     - IDMU.v3.[type]_TEST.sql creates and loads the testing database
