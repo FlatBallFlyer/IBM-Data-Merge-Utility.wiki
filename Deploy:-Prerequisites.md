@@ -1,6 +1,3 @@
-## Java 1.8
-Find details to install java 1.8 at http://www.oracle.com/technetwork/java/javase/downloads/index.html
-
 ## J2EE Server
 Install a J2EE Server - here are some free J2EE Servers:
 - Tomcat http://tomcat.apache.org 
