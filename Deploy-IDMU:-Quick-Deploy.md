@@ -6,7 +6,6 @@ Download the following files and place them in a directory accessible to your ne
 Note: You can probably use more recent versions with the script, these file names are just the defaults.
 
   Copy these files to your install source directory: Default is /mnt/hgfs/iso
-  - idmu-war-vXX.war from the release page NOTE: Rename to ROOT.war
   - apache-tomcat-7.0.62.tar.gz 
       - wget http://www.trieuvan.com/apache/tomcat/tomcat-7/v7.0.62/bin/apache-tomcat-7.0.62.tar.gz
   - RHEL-7.0-20140507.0-Server-x86_64-dvd1.iso (for MySql)
