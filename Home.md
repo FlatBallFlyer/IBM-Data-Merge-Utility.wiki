@@ -1,4 +1,4 @@
-# Welcome to the IBM-Data-Merge-Utility wiki!  
+# Welcome to the IDMU wiki!  
 Version 3.1.1 is now available. The new template editor is included and can be accessed at
 yourhost:port/editor/src/html/app.html
 Currently Firefox is the only supported browser.
