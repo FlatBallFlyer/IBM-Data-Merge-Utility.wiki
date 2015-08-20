@@ -20,6 +20,6 @@ Use one of the following techniques
  - http://yourhost:port/idmu/merge should return "This is the default template"
 
 ## Post Installation Configuration
- - See the LINK for instructions on how to load the system template package.
+ - See the the [Deploy: Configuration wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-Configuration) for instructions on how to load the system template package.
  - See the LINK for instructions on installing the jdbc test database and templates
  - See the LINK for instructions on configuring jdbc database template persistence
