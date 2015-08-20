@@ -7,8 +7,8 @@ As of IDMU v3.1.2 the only prerequisites are:
 
 After the prerequisites are deployed follow these steps.
 ## Create the idmu configuration directory
- - mkdir /opt/ibm/idmu
- - Note: You can use an alternate folder by specifying a j2ee context-param or system environment variable for IDMU_ROOT. If you do this you should copy the webapps/ROOT/WEB-INF/properties/idmu.properties file to $IDMU_ROOT/properties and change the values of the idmu runtime properties to match you new directory structure.
+ - ensure that the user running tomcat either has full access to, or rights to create the idmu root configuration directory. By default this is /opt/ibm/idmu
+ - You can use an alternate folder by specifying a j2ee context-param or system environment variable for IDMU_ROOT. If you do this you should edit the $IDMU_ROOT/properties/idmu.properties file to match you new directory structure. 
 
 ## Install the idmu war as ROOT.war 
 Use one of the following techniques
@@ -19,25 +19,7 @@ Use one of the following techniques
 ## Verify that IDMU is functional 
  - http://yourhost:port/idmu/merge should return "This is the default template"
 
-## Configure Database Template Persistence (Optional)
- - Run the Template Database DDL for your database, found in /opt/ibm/idmu/database
-   - i.e. for MySql run
-   - mysql --user=user --password=password < /opt/ibm/idmu/database/IDMU.v3.MYSQL_TEMPLATE.sql
- - configure the idmuTemplates datasource in /opt/ibm/idmu/properties/databasePools.properties
- - If you are using a non-mysql database, ensure that your jdbc driver jar is in the tomcat path
- - reinitialize IDMU
-   - curl -X POST yourhost:port/Initialize
-
-## Load System Templates (Optional but recommended)
- - curl --upload /opt/ibm/idmu/packages/system.json yourhost:port/idmu/templatePackage
- - http://yourhost:port/idmu/status/ should return a system status page
-
-## Load the Testing data and templates (Optional)
- - Run the testing database sql found in /opt/ibm/idmu/database
-   - mysql --user=user --password=password < /opt/ibm/idmu/database/IDMU.v3.MYSQL_TEST.sql
- - Configure the testgenDB in /opt/ibm/idmu/properties/databasePools.properties
- - Load the testing templates
-  - curl --upload /opt/ibm/idmu/packages/test.json yourhost:port/idmu/templatePackage
- - You can now run the JDBC Testing template
-  - http://yourhost:port/idmu/merge?DragonFlyFullName=test.jdbc.
-  - should return a report of "Company and Contact" information.
+## Post Installation Configuration
+ - See the LINK for instructions on how to load the system template package.
+ - See the LINK for instructions on installing the jdbc test database and templates
+ - See the LINK for instructions on configuring jdbc database template persistence
