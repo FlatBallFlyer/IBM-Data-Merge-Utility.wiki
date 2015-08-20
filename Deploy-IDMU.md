@@ -22,4 +22,4 @@ Use one of the following techniques
 ## Post Installation Configuration
  - See the the [Deploy: Configuration wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-Configuration) for instructions on how to load the system template package.
  - See the [Deploy: JDBC Testing wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-JDBC-Testing) for instructions on installing the jdbc test database and templates
- - See the LINK for instructions on configuring jdbc database template persistence
+ - See the [Deploy: JDBC Persistence wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-JDBC-Persistence) for instructions on configuring jdbc database template persistence
