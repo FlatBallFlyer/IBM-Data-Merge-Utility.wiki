@@ -10,5 +10,5 @@ Template collections are json formatted files than can be loaded into the IDMU p
 
 ##Configuring Runtime options
 Runtime options are configured in the $IDMU_ROOT/properties/idmu.properties file.
- - See LINK for installing the jdbc testing data source and templates
+ - See [Deploy: JDBC Testing wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-JDBC-Testing) to installg the jdbc testing data source and templates
  - See LINK for configuring database template persistence
