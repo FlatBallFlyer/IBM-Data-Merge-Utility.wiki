@@ -7,8 +7,8 @@ As of IDMU v3.1.2 the only prerequisites are:
 
 After the prerequisites are deployed follow these steps.
 ## Create the idmu configuration directory
- - ensure that the user running tomcat either has full access to, or rights to create the idmu root configuration directory. By default this is /opt/ibm/idmu
- - You can use an alternate folder by specifying a j2ee context-param or system environment variable for IDMU_ROOT. If you do this you should edit the $IDMU_ROOT/properties/idmu.properties file to match you new directory structure. 
+ - Ensure that the user running tomcat either has full access to, or rights to create the idmu root configuration directory. By default this is /opt/ibm/idmu
+ - You can use an alternate folder by specifying a j2ee context-param or system environment variable for IDMU_ROOT. If you do this you should edit the $IDMU_ROOT/properties/idmu.properties file to match you new directory structure and re-initilize the application after it is installed. 
 
 ## Install the idmu war as ROOT.war 
 Use one of the following techniques
