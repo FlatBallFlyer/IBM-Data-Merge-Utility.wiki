@@ -1,7 +1,5 @@
 # Welcome to the IDMU wiki!  
-Version 3.1.1 is now available. The new template editor is included and can be accessed at
-yourhost:port/editor/src/html/app.html
-Currently Firefox is the only supported browser.
+Version 3.1.1 is now available, version 3.1.2 with a polished look, convenient install and config and a User and Administration Guide is due to release on 8-25-15. Incremental improvements in the template editor including full cross browser support is also included in this release.
 
 If you are interested in using IDMU, here are a few links to get you started.
 * A quick introduction [video](https://www.youtube.com/watch?v=RY6KAqQorpk)
