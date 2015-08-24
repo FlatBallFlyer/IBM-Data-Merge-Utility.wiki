@@ -11,4 +11,4 @@ Configure idmuTemplates Data Sources in the $IDMU_ROOT/properties/databasePools.
 Edit the $IDMU_ROOT/properties/idmu.properties file and set db-persist=yes
 
 ##Load system templates
-See [Deploy: Configure wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-Configuration) for instructions on loading system templates
+You will want to deploy the system templates, using the Load Template Packages buttons at the bottom of the IDMU Home Page.
