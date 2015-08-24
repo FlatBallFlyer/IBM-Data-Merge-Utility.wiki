@@ -23,5 +23,3 @@ Use one of the following techniques
  - See [Deploy: JDBC Persistence wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-JDBC-Persistence) to configure optional jdbc template persistence
  - See the [Deploy: JDBC Testing wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-JDBC-Testing) to install the optional jdbc test database 
  - Load the system templates (and the testing and training templates if you like) by clicking the load package buttons at the bottom of the IDMU home page. 
-
-See the [Deploy: Configuration wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-Configuration) for other configuration options.
