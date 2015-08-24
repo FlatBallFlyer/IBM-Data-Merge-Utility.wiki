@@ -7,7 +7,7 @@ As of IDMU v3.1.2 the only prerequisites are:
 
 After the prerequisites are deployed follow these steps.
 ## Create the idmu configuration directory
- - Ensure that the user running tomcat either has full access to, or rights to create the idmu root configuration directory. By default this is /opt/ibm/idmu
+ - Ensure that the user running your J2EE server either has full access to, or rights to create the idmu root configuration directory. By default this is /opt/ibm/idmu
  - You can use an alternate folder by specifying a j2ee context-param or system environment variable for IDMU_ROOT. If you do this you should edit the $IDMU_ROOT/properties/idmu.properties file to match you new directory structure and re-initilize the application after it is installed. 
 
 ## Install the idmu war as ROOT.war 
@@ -17,9 +17,11 @@ Use one of the following techniques
  - Using your J2EE servers typical application deployment tools.
 
 ## Verify that IDMU is functional 
- - http://yourhost:port/idmu/merge should return "This is the default template"
+ - http://yourhost:port/ to see the IDMU Home Page
 
 ## Post Installation Configuration
- - See the [Deploy: Configuration wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-Configuration) to load the system template package.
- - See the [Deploy: JDBC Testing wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-JDBC-Testing) to install the jdbc test database and templates
- - See the [Deploy: JDBC Persistence wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-JDBC-Persistence) to configure jdbc template persistence
+ - See [Deploy: JDBC Persistence wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-JDBC-Persistence) to configure optional jdbc template persistence
+ - See the [Deploy: JDBC Testing wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-JDBC-Testing) to install the optional jdbc test database 
+ - Load the system templates (and the testing and training templates if you like) by clicking the load package buttons at the bottom of the IDMU home page. 
+
+See the [Deploy: Configuration wiki](https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/wiki/Deploy:-Configuration) for other configuration options.
