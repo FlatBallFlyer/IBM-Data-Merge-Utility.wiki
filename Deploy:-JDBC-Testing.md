@@ -7,8 +7,7 @@ Configure testgenDB Data Sources in the $IDMU_ROOT/properties/databasePools.prop
   - see the properties file for an example
 
 ##Load the templates
-Load the jdbc testing templates
-  - curl $IDMU_ROOT/packages/test.json yourhost:port/idmu/templatePackage
+Load the jdbc testing templates using the Testing Template button in the Load Template Packages section of the IDMU Home Page. 
 
 ##Validate
 Use the template editor to locate and merge the test_jdbc.report. template
