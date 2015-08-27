@@ -1,4 +1,4 @@
-As of IDMU v3.1.2 the only prerequisites are:
+IDMU v3.1.3 prerequisites:
  - Java 1.7
  - J2EE (Tested with Tomcat v1.7 and v1.8)
     - javax.servlet 3.0.1 
