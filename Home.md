@@ -1,5 +1,5 @@
 # Welcome to the IDMU wiki!  
-Version 3.1.3 has been released. 
+Version 3.1.4 has been released. 
 If you are interested in using IDMU, here are a few links to get you started.
 * Find the latest release at (https://github.com/FlatBallFlyer/IBM-Data-Merge-Utility/releases)
 * A quick introduction [video](https://www.youtube.com/watch?v=RY6KAqQorpk)
